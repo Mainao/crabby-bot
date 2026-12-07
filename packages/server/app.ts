@@ -173,7 +173,10 @@ app.post("/api/chat", async (req, res) => {
             system: CRABBY_SYSTEM_PROMPT,
             messages: await convertToModelMessages(structuredClone(messages)),
             temperature: 0.7,
-            maxOutputTokens: 800,
+            maxOutputTokens: 1024,
+            providerOptions: {
+                google: { thinkingConfig: { thinkingLevel: "minimal" } },
+            },
         });
 
         pipeUIMessageStreamToResponse({
