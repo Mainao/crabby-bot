@@ -1,0 +1,57 @@
+name: CI & Deploy
+
+on:
+    push:
+        branches: [main]
+    pull_request:
+        branches: [main]
+
+jobs:
+    check:
+        name: Typecheck & build
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v4
+            - uses: oven-sh/setup-bun@v2
+
+            - name: Install dependencies
+              run: bun install --frozen-lockfile
+
+            - name: Typecheck server
+              run: bunx tsc --noEmit
+              working-directory: packages/server
+
+            - name: Typecheck & build client
+              run: bun run build
+              working-directory: packages/client
+              env:
+                  VITE_API_BASE_URL: ${{ vars.VITE_API_BASE_URL }}
+
+    deploy:
+        name: Deploy to Cloudflare
+        needs: check
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        runs-on: ubuntu-latest
+        env:
+            CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+            CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        steps:
+            - uses: actions/checkout@v4
+            - uses: oven-sh/setup-bun@v2
+
+            - name: Install dependencies
+              run: bun install --frozen-lockfile
+
+            - name: Deploy server (Worker)
+              run: bunx wrangler deploy
+              working-directory: packages/server
+
+            - name: Build client
+              run: bun run build
+              working-directory: packages/client
+              env:
+                  VITE_API_BASE_URL: ${{ vars.VITE_API_BASE_URL }}
+
+            - name: Deploy client (Pages)
+              run: bunx wrangler pages deploy dist --project-name crabby-bot --branch main
+              working-directory: packages/client
