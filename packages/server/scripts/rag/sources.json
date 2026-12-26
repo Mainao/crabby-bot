@@ -1,0 +1,1132 @@
+{
+  "note": "Text only. Credit NOAA and link the url. Phase 1 = oceanFacts; phase 2 = species (check unverified URLs, skip 404s).",
+  "oceanFacts": [
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "How long do Greenland sharks live?",
+      "url": "https://oceanservice.noaa.gov/facts/greenland-shark.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What is the fastest fish in the ocean?",
+      "url": "https://oceanservice.noaa.gov/facts/fastest-fish.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What is the biggest fish in the ocean?",
+      "url": "https://oceanservice.noaa.gov/facts/bigfish.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "Do sharks eat people?",
+      "url": "https://oceanservice.noaa.gov/facts/sharkseat.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "Do fish sleep?",
+      "url": "https://oceanservice.noaa.gov/facts/fish-sleep.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "Are all fish cold-blooded?",
+      "url": "https://oceanservice.noaa.gov/facts/cold-blooded.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "Where do fish go when it freezes outside?",
+      "url": "https://oceanservice.noaa.gov/facts/fish-freeze.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What is a pelagic fish?",
+      "url": "https://oceanservice.noaa.gov/facts/pelagic.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What is a turkeyfish?",
+      "url": "https://oceanservice.noaa.gov/facts/turkeyfish.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "Are lionfish a threat to Atlantic Ocean fish?",
+      "url": "https://oceanservice.noaa.gov/facts/lionfish.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What are the oldest living animals in the world?",
+      "url": "https://oceanservice.noaa.gov/facts/oldest-living-animal.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What is the longest-lived marine mammal?",
+      "url": "https://oceanservice.noaa.gov/facts/bowhead.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "Do whales make noise?",
+      "url": "https://oceanservice.noaa.gov/facts/whalesounds.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What makes the right whale \"right\"?",
+      "url": "https://oceanservice.noaa.gov/facts/rtwhale.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "Was Moby Dick a real whale?",
+      "url": "https://oceanservice.noaa.gov/facts/mobydick.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "Are dolphins fish?",
+      "url": "https://oceanservice.noaa.gov/facts/dolphin.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What is the difference between a dolphin and a porpoise?",
+      "url": "https://oceanservice.noaa.gov/facts/dolphin_porpoise.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What's the difference between a seal and a sea lion?",
+      "url": "https://oceanservice.noaa.gov/facts/seal-sealion.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "Can penguins fly?",
+      "url": "https://oceanservice.noaa.gov/facts/penguinsfly.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What threats do seabirds face?",
+      "url": "https://oceanservice.noaa.gov/facts/seabird-threats.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What causes a sea turtle to be born male or female?",
+      "url": "https://oceanservice.noaa.gov/facts/temperature-dependent.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "How do sea turtles hatch?",
+      "url": "https://oceanservice.noaa.gov/facts/turtle-hatch.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What makes the green turtle...green?",
+      "url": "https://oceanservice.noaa.gov/facts/green-turtle.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What is the largest sea turtle?",
+      "url": "https://oceanservice.noaa.gov/facts/leatherback.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "Do alligators live in the ocean?",
+      "url": "https://oceanservice.noaa.gov/facts/alligator.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What are jellyfish made of?",
+      "url": "https://oceanservice.noaa.gov/facts/jellyfish.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What is the most venomous marine animal?",
+      "url": "https://oceanservice.noaa.gov/facts/box-jellyfish.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What is a Portuguese Man o' War?",
+      "url": "https://oceanservice.noaa.gov/facts/portuguese-man-o-war.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What are the vampire squid and the vampire fish?",
+      "url": "https://oceanservice.noaa.gov/facts/vampire-squid-fish.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What is a nautilus?",
+      "url": "https://oceanservice.noaa.gov/facts/nautilus.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "Are horseshoe crabs really crabs?",
+      "url": "https://oceanservice.noaa.gov/facts/horseshoe-crab.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "Are starfish really fish?",
+      "url": "https://oceanservice.noaa.gov/facts/starfish.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "Are sea cucumbers vegetables?",
+      "url": "https://oceanservice.noaa.gov/facts/seacuke.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What are barnacles?",
+      "url": "https://oceanservice.noaa.gov/facts/barnacles.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What is a bivalve mollusk?",
+      "url": "https://oceanservice.noaa.gov/facts/bivalve.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What are Christmas tree worms?",
+      "url": "https://oceanservice.noaa.gov/facts/xmas-tree.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What is a sponge?",
+      "url": "https://oceanservice.noaa.gov/facts/sponge.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What is a glass sponge?",
+      "url": "https://oceanservice.noaa.gov/facts/glass-sponge.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What are plankton?",
+      "url": "https://oceanservice.noaa.gov/facts/plankton.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What are phytoplankton?",
+      "url": "https://oceanservice.noaa.gov/facts/phyto.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What is bioluminescence?",
+      "url": "https://oceanservice.noaa.gov/facts/biolum.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "What is an extremophile?",
+      "url": "https://oceanservice.noaa.gov/facts/extremophile.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "How many species live in the ocean?",
+      "url": "https://oceanservice.noaa.gov/facts/ocean-species.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "marine-animals",
+      "title": "Are mermaids real?",
+      "url": "https://oceanservice.noaa.gov/facts/mermaids.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "coral-reefs",
+      "title": "Are coral animals or plants?",
+      "url": "https://oceanservice.noaa.gov/facts/coral.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "coral-reefs",
+      "title": "What is a coral reef made of?",
+      "url": "https://oceanservice.noaa.gov/facts/coralmadeof.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "coral-reefs",
+      "title": "What are the three main types of coral reefs?",
+      "url": "https://oceanservice.noaa.gov/facts/threecorals.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "coral-reefs",
+      "title": "In what types of water do corals live?",
+      "url": "https://oceanservice.noaa.gov/facts/coralwaters.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "coral-reefs",
+      "title": "What species live in and around coral reefs?",
+      "url": "https://oceanservice.noaa.gov/facts/coral_species.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "coral-reefs",
+      "title": "What are brain corals?",
+      "url": "https://oceanservice.noaa.gov/facts/brain-coral.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "coral-reefs",
+      "title": "What is coral spawning?",
+      "url": "https://oceanservice.noaa.gov/facts/coral-spawning.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "coral-reefs",
+      "title": "What is coral bleaching?",
+      "url": "https://oceanservice.noaa.gov/facts/coral_bleach.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "coral-reefs",
+      "title": "Can a coral reef recover from bleaching and other stressful events?",
+      "url": "https://oceanservice.noaa.gov/facts/reef-resilience.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "coral-reefs",
+      "title": "How does climate change affect coral reefs?",
+      "url": "https://oceanservice.noaa.gov/facts/coralreef-climate.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "coral-reefs",
+      "title": "How does overfishing affect coral reefs?",
+      "url": "https://oceanservice.noaa.gov/facts/coral-overfishing.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "coral-reefs",
+      "title": "How does land-based pollution threaten coral reefs?",
+      "url": "https://oceanservice.noaa.gov/facts/coral-pollution.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "coral-reefs",
+      "title": "What is the largest living structure on Earth?",
+      "url": "https://oceanservice.noaa.gov/facts/gbrlargeststructure.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "coral-reefs",
+      "title": "What ocean basin has the most corals?",
+      "url": "https://oceanservice.noaa.gov/facts/most_coral.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "coral-reefs",
+      "title": "What are Mesophotic Coral Ecosystems?",
+      "url": "https://oceanservice.noaa.gov/facts/mesophotic.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "coral-reefs",
+      "title": "What do coral reefs have to do with medicine?",
+      "url": "https://oceanservice.noaa.gov/facts/coral_medicine.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "coral-reefs",
+      "title": "How do coral reefs protect life and property?",
+      "url": "https://oceanservice.noaa.gov/facts/coral_protect.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "coral-reefs",
+      "title": "What is an artificial reef?",
+      "url": "https://oceanservice.noaa.gov/facts/artificial-reef.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "coral-reefs",
+      "title": "What can I do to protect coral reefs?",
+      "url": "https://oceanservice.noaa.gov/facts/thingsyoucando.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ecosystems",
+      "title": "What is the intertidal zone?",
+      "url": "https://oceanservice.noaa.gov/facts/intertidal-zone.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ecosystems",
+      "title": "What is a tide pool?",
+      "url": "https://oceanservice.noaa.gov/facts/tide-pool.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ecosystems",
+      "title": "What is a kelp forest?",
+      "url": "https://oceanservice.noaa.gov/facts/kelp.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ecosystems",
+      "title": "What lives in a kelp forest?",
+      "url": "https://oceanservice.noaa.gov/facts/kelplives.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ecosystems",
+      "title": "What is seaweed?",
+      "url": "https://oceanservice.noaa.gov/facts/seaweed.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ecosystems",
+      "title": "Why are aquatic plants so important?",
+      "url": "https://oceanservice.noaa.gov/facts/underwaterplants.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ecosystems",
+      "title": "What is a mangrove forest?",
+      "url": "https://oceanservice.noaa.gov/facts/mangroves.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ecosystems",
+      "title": "What is a salt marsh?",
+      "url": "https://oceanservice.noaa.gov/facts/saltmarsh.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ecosystems",
+      "title": "What is an estuary?",
+      "url": "https://oceanservice.noaa.gov/facts/estuary.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ecosystems",
+      "title": "What types of plants and animals live in an estuary?",
+      "url": "https://oceanservice.noaa.gov/facts/estuarylife.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ecosystems",
+      "title": "What is a wetland?",
+      "url": "https://oceanservice.noaa.gov/facts/wetland.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ecosystems",
+      "title": "What is a seamount?",
+      "url": "https://oceanservice.noaa.gov/facts/seamounts.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ecosystems",
+      "title": "What is a hydrothermal vent?",
+      "url": "https://oceanservice.noaa.gov/facts/vents.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ecosystems",
+      "title": "What is a whale fall?",
+      "url": "https://oceanservice.noaa.gov/facts/whale-fall.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ecosystems",
+      "title": "What is marine snow?",
+      "url": "https://oceanservice.noaa.gov/facts/marinesnow.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ecosystems",
+      "title": "What is the Sargasso Sea?",
+      "url": "https://oceanservice.noaa.gov/facts/sargassosea.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ecosystems",
+      "title": "What is blue carbon?",
+      "url": "https://oceanservice.noaa.gov/facts/bluecarbon.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ecosystems",
+      "title": "What is sea foam?",
+      "url": "https://oceanservice.noaa.gov/facts/seafoam.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "threats-conservation",
+      "title": "What is ocean acidification?",
+      "url": "https://oceanservice.noaa.gov/facts/acidification.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "threats-conservation",
+      "title": "What is a dead zone?",
+      "url": "https://oceanservice.noaa.gov/facts/deadzone.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "threats-conservation",
+      "title": "What is a red tide?",
+      "url": "https://oceanservice.noaa.gov/facts/redtide.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "threats-conservation",
+      "title": "Are all algal blooms harmful?",
+      "url": "https://oceanservice.noaa.gov/facts/habharm.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "threats-conservation",
+      "title": "Why do Harmful Algal Blooms occur?",
+      "url": "https://oceanservice.noaa.gov/facts/why_habs.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "threats-conservation",
+      "title": "What are microplastics?",
+      "url": "https://oceanservice.noaa.gov/facts/microplastics.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "threats-conservation",
+      "title": "What is marine debris?",
+      "url": "https://oceanservice.noaa.gov/facts/marinedebris.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "threats-conservation",
+      "title": "Can marine debris degrade on its own in the environment?",
+      "url": "https://oceanservice.noaa.gov/facts/degrade.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "threats-conservation",
+      "title": "What is the most common form of ocean litter?",
+      "url": "https://oceanservice.noaa.gov/facts/most-common-ocean-litter.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "threats-conservation",
+      "title": "What is ocean noise?",
+      "url": "https://oceanservice.noaa.gov/facts/ocean-noise.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "threats-conservation",
+      "title": "How does oil impact marine life?",
+      "url": "https://oceanservice.noaa.gov/facts/oilimpacts.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "threats-conservation",
+      "title": "What is an invasive species?",
+      "url": "https://oceanservice.noaa.gov/facts/invasive.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "threats-conservation",
+      "title": "What's the difference between a threatened and endangered species?",
+      "url": "https://oceanservice.noaa.gov/facts/endangered.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "threats-conservation",
+      "title": "What is a marine protected area?",
+      "url": "https://oceanservice.noaa.gov/facts/mpa.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "threats-conservation",
+      "title": "What is a national marine sanctuary?",
+      "url": "https://oceanservice.noaa.gov/facts/nms.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "threats-conservation",
+      "title": "What is ocean etiquette?",
+      "url": "https://oceanservice.noaa.gov/facts/ocean-etiquette.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "threats-conservation",
+      "title": "How do hurricanes affect sea life?",
+      "url": "https://oceanservice.noaa.gov/facts/hurricanes-sea-life.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "Why is the ocean blue?",
+      "url": "https://oceanservice.noaa.gov/facts/oceanblue.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "Why is the ocean salty?",
+      "url": "https://oceanservice.noaa.gov/facts/whysalty.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "Why is the ocean salty, but rivers flowing into it are not?",
+      "url": "https://oceanservice.noaa.gov/facts/riversnotsalty.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "How deep is the ocean?",
+      "url": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "How much water is in the ocean?",
+      "url": "https://oceanservice.noaa.gov/facts/oceanwater.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "How much of the ocean have we explored?",
+      "url": "https://oceanservice.noaa.gov/facts/exploration.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "How many oceans are there?",
+      "url": "https://oceanservice.noaa.gov/facts/howmanyoceans.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "What's the difference between an ocean and a sea?",
+      "url": "https://oceanservice.noaa.gov/facts/oceanorsea.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "What are the seven seas?",
+      "url": "https://oceanservice.noaa.gov/facts/sevenseas.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "What is the largest ocean basin on Earth?",
+      "url": "https://oceanservice.noaa.gov/facts/biggestocean.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "What is the smallest ocean?",
+      "url": "https://oceanservice.noaa.gov/facts/smallestocean.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "How big is the Atlantic Ocean?",
+      "url": "https://oceanservice.noaa.gov/facts/atlantic.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "How did the Pacific Ocean get its name?",
+      "url": "https://oceanservice.noaa.gov/facts/pacific.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "Why do we have oceans?",
+      "url": "https://oceanservice.noaa.gov/facts/why_oceans.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "How much oxygen comes from the ocean?",
+      "url": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "Why should we care about the ocean?",
+      "url": "https://oceanservice.noaa.gov/facts/why-care-about-ocean.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "What does the ocean have to do with human health?",
+      "url": "https://oceanservice.noaa.gov/facts/ocean-human-health.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "How does pressure change with ocean depth?",
+      "url": "https://oceanservice.noaa.gov/facts/pressure.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "Why does the ocean get colder at depth?",
+      "url": "https://oceanservice.noaa.gov/facts/coldocean.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "What is a thermocline?",
+      "url": "https://oceanservice.noaa.gov/facts/thermocline.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "How far does light travel in the ocean?",
+      "url": "https://oceanservice.noaa.gov/facts/light_travel.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "How far does sound travel in the ocean?",
+      "url": "https://oceanservice.noaa.gov/facts/sound.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "Can the ocean freeze?",
+      "url": "https://oceanservice.noaa.gov/facts/oceanfreeze.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "Can humans drink seawater?",
+      "url": "https://oceanservice.noaa.gov/facts/drinksw.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "What is an iceberg?",
+      "url": "https://oceanservice.noaa.gov/facts/iceberg.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "What color is an iceberg?",
+      "url": "https://oceanservice.noaa.gov/facts/iceberg-color.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "How does sand form?",
+      "url": "https://oceanservice.noaa.gov/facts/sand.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "Do volcanoes occur in the ocean?",
+      "url": "https://oceanservice.noaa.gov/facts/volcanoes.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "What is the longest mountain range on earth?",
+      "url": "https://oceanservice.noaa.gov/facts/midoceanridge.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "Where is Point Nemo?",
+      "url": "https://oceanservice.noaa.gov/facts/nemo.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "What is the Bermuda Triangle?",
+      "url": "https://oceanservice.noaa.gov/facts/bermudatri.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "Are there oceans on other planets?",
+      "url": "https://oceanservice.noaa.gov/facts/et-oceans.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "Why do scientists measure sea surface temperature?",
+      "url": "https://oceanservice.noaa.gov/facts/sea-surface-temperature.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "Is sea level rising?",
+      "url": "https://oceanservice.noaa.gov/facts/sealevel.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "ocean-basics",
+      "title": "How is sea level rise related to climate change?",
+      "url": "https://oceanservice.noaa.gov/facts/sealevelclimate.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "tides-currents-waves",
+      "title": "What are tides?",
+      "url": "https://oceanservice.noaa.gov/facts/tides.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "tides-currents-waves",
+      "title": "What's the difference between a tide and a current?",
+      "url": "https://oceanservice.noaa.gov/facts/tidescurrents.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "tides-currents-waves",
+      "title": "How many high tides are there per day?",
+      "url": "https://oceanservice.noaa.gov/facts/high-tide.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "tides-currents-waves",
+      "title": "How frequent are tides?",
+      "url": "https://oceanservice.noaa.gov/facts/tidefrequency.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "tides-currents-waves",
+      "title": "Are tides higher when the moon is directly overhead?",
+      "url": "https://oceanservice.noaa.gov/facts/moon-tide.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "tides-currents-waves",
+      "title": "Why do we have spring tides in the fall?",
+      "url": "https://oceanservice.noaa.gov/facts/springtide.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "tides-currents-waves",
+      "title": "What is a King Tide?",
+      "url": "https://oceanservice.noaa.gov/facts/kingtide.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "tides-currents-waves",
+      "title": "Where is the highest tide?",
+      "url": "https://oceanservice.noaa.gov/facts/highesttide.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "tides-currents-waves",
+      "title": "What is a current?",
+      "url": "https://oceanservice.noaa.gov/facts/current.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "tides-currents-waves",
+      "title": "What is a gyre?",
+      "url": "https://oceanservice.noaa.gov/facts/gyre.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "tides-currents-waves",
+      "title": "What is the global ocean conveyor belt?",
+      "url": "https://oceanservice.noaa.gov/facts/conveyor.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "tides-currents-waves",
+      "title": "What is the Atlantic Meridional Overturning Circulation (AMOC)?",
+      "url": "https://oceanservice.noaa.gov/facts/amoc.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "tides-currents-waves",
+      "title": "How fast is the Gulf Stream?",
+      "url": "https://oceanservice.noaa.gov/facts/gulfstreamspeed.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "tides-currents-waves",
+      "title": "What is an eddy?",
+      "url": "https://oceanservice.noaa.gov/facts/eddy.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "tides-currents-waves",
+      "title": "What is upwelling?",
+      "url": "https://oceanservice.noaa.gov/facts/upwelling.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "tides-currents-waves",
+      "title": "What is a rip current?",
+      "url": "https://oceanservice.noaa.gov/facts/ripcurrent.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "tides-currents-waves",
+      "title": "Why does the ocean have waves?",
+      "url": "https://oceanservice.noaa.gov/facts/wavesinocean.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "tides-currents-waves",
+      "title": "What is a rogue wave?",
+      "url": "https://oceanservice.noaa.gov/facts/roguewaves.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "tides-currents-waves",
+      "title": "What is a tsunami?",
+      "url": "https://oceanservice.noaa.gov/facts/tsunami.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "tides-currents-waves",
+      "title": "What is a tidal wave?",
+      "url": "https://oceanservice.noaa.gov/facts/tidalwave.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "tides-currents-waves",
+      "title": "Where is Earth's Largest Waterfall?",
+      "url": "https://oceanservice.noaa.gov/facts/largest-waterfall.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "tides-currents-waves",
+      "title": "What are the doldrums?",
+      "url": "https://oceanservice.noaa.gov/facts/doldrums.html"
+    },
+    {
+      "source": "noaa-ocean-facts",
+      "category": "tides-currents-waves",
+      "title": "What are the Roaring Forties?",
+      "url": "https://oceanservice.noaa.gov/facts/roaring-forties.html"
+    }
+  ],
+  "species": [
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Invertebrates",
+      "title": "Alaska Snow Crab",
+      "url": "https://www.fisheries.noaa.gov/species/alaska-snow-crab",
+      "verified": true
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Invertebrates",
+      "title": "American Lobster",
+      "url": "https://www.fisheries.noaa.gov/species/american-lobster",
+      "verified": true
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Fish",
+      "title": "African Coelacanth",
+      "url": "https://www.fisheries.noaa.gov/species/african-coelacanth",
+      "verified": true
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Sharks",
+      "title": "Atlantic Common Thresher Shark",
+      "url": "https://www.fisheries.noaa.gov/species/atlantic-common-thresher-shark",
+      "verified": true
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Whales",
+      "title": "Humpback Whale",
+      "url": "https://www.fisheries.noaa.gov/species/humpback-whale",
+      "verified": false
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Whales",
+      "title": "Blue Whale",
+      "url": "https://www.fisheries.noaa.gov/species/blue-whale",
+      "verified": false
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Whales",
+      "title": "Killer Whale",
+      "url": "https://www.fisheries.noaa.gov/species/killer-whale",
+      "verified": false
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Whales",
+      "title": "Gray Whale",
+      "url": "https://www.fisheries.noaa.gov/species/gray-whale",
+      "verified": false
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Whales",
+      "title": "Sperm Whale",
+      "url": "https://www.fisheries.noaa.gov/species/sperm-whale",
+      "verified": false
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Whales",
+      "title": "North Atlantic Right Whale",
+      "url": "https://www.fisheries.noaa.gov/species/north-atlantic-right-whale",
+      "verified": false
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Whales",
+      "title": "Beluga Whale",
+      "url": "https://www.fisheries.noaa.gov/species/beluga-whale",
+      "verified": false
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Dolphins & Porpoises",
+      "title": "Common Bottlenose Dolphin",
+      "url": "https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin",
+      "verified": false
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Seals & Sea Lions",
+      "title": "Hawaiian Monk Seal",
+      "url": "https://www.fisheries.noaa.gov/species/hawaiian-monk-seal",
+      "verified": false
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Seals & Sea Lions",
+      "title": "California Sea Lion",
+      "url": "https://www.fisheries.noaa.gov/species/california-sea-lion",
+      "verified": false
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Seals & Sea Lions",
+      "title": "Harbor Seal",
+      "url": "https://www.fisheries.noaa.gov/species/harbor-seal",
+      "verified": false
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Sea Turtles",
+      "title": "Green Turtle",
+      "url": "https://www.fisheries.noaa.gov/species/green-turtle",
+      "verified": false
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Sea Turtles",
+      "title": "Loggerhead Turtle",
+      "url": "https://www.fisheries.noaa.gov/species/loggerhead-turtle",
+      "verified": false
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Sea Turtles",
+      "title": "Leatherback Turtle",
+      "url": "https://www.fisheries.noaa.gov/species/leatherback-turtle",
+      "verified": false
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Sea Turtles",
+      "title": "Hawksbill Turtle",
+      "url": "https://www.fisheries.noaa.gov/species/hawksbill-turtle",
+      "verified": false
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Sea Turtles",
+      "title": "Kemp's Ridley Turtle",
+      "url": "https://www.fisheries.noaa.gov/species/kemps-ridley-turtle",
+      "verified": false
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Sharks",
+      "title": "White Shark",
+      "url": "https://www.fisheries.noaa.gov/species/white-shark",
+      "verified": false
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Sharks",
+      "title": "Oceanic Whitetip Shark",
+      "url": "https://www.fisheries.noaa.gov/species/oceanic-whitetip-shark",
+      "verified": false
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Sharks",
+      "title": "Scalloped Hammerhead Shark",
+      "url": "https://www.fisheries.noaa.gov/species/scalloped-hammerhead-shark",
+      "verified": false
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Rays",
+      "title": "Giant Manta Ray",
+      "url": "https://www.fisheries.noaa.gov/species/giant-manta-ray",
+      "verified": false
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Corals",
+      "title": "Elkhorn Coral",
+      "url": "https://www.fisheries.noaa.gov/species/elkhorn-coral",
+      "verified": false
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Corals",
+      "title": "Staghorn Coral",
+      "url": "https://www.fisheries.noaa.gov/species/staghorn-coral",
+      "verified": false
+    },
+    {
+      "source": "noaa-fisheries-species",
+      "category": "Invertebrates",
+      "title": "Dungeness Crab",
+      "url": "https://www.fisheries.noaa.gov/species/dungeness-crab",
+      "verified": false
+    }
+  ]
+}
